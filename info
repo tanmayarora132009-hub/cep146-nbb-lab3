@@ -1,0 +1,76 @@
+
+Host Name:                     STARLIGHT
+OS Name:                       Microsoft Windows 11 Home
+OS Version:                    10.0.26200 N/A Build 26200
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Workstation
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              tanmay13janu@outlook.com
+Registered Organization:       HP
+Product ID:                    00342-21466-09384-AAOEM
+Original Install Date:         1/13/2026, 6:14:27 AM
+System Boot Time:              2/4/2026, 2:42:52 PM
+System Manufacturer:           HP
+System Model:                  OMEN Gaming Laptop 16-ap0xxx
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 25 Model 97 Stepping 2 AuthenticAMD ~2501 Mhz
+BIOS Version:                  AMI F.11, 12/16/2025
+Windows Directory:             C:\windows
+System Directory:              C:\windows\system32
+Boot Device:                   \Device\HarddiskVolume1
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC-05:00) Eastern Time (US & Canada)
+Total Physical Memory:         31,798 MB
+Available Physical Memory:     15,036 MB
+Virtual Memory: Max Size:      47,158 MB
+Virtual Memory: Available:     23,469 MB
+Virtual Memory: In Use:        23,689 MB
+Page File Location(s):         C:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\STARLIGHT
+Hotfix(s):                     6 Hotfix(s) Installed.
+                               [01]: KB5066128
+                               [02]: KB5050575
+                               [03]: KB5054156
+                               [04]: KB5071430
+                               [05]: KB5074109
+                               [06]: KB5071142
+Network Card(s):               4 NIC(s) Installed.
+                               [01]: Realtek Gaming GbE Family Controller
+                                     Connection Name: Ethernet
+                                     Status:          Media disconnected
+                               [02]: Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+                                     Connection Name: Wi-Fi
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     10.101.20.20
+                                     IP address(es)
+                                     [01]: 10.248.121.9
+                                     [02]: fe80::27b0:3338:ae3a:96d3
+                               [03]: Bluetooth Device (Personal Area Network)
+                                     Connection Name: Bluetooth Network Connection
+                                     Status:          Media disconnected
+                               [04]: TAP-Windows Adapter V9
+                                     Connection Name: McAfee VPN
+                                     Status:          Media disconnected
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                                     Base Virtualization Support
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     Secure Boot
+                                     DMA Protection
+                                     UEFI Code Readonly
+                                     SMM Security Mitigations 1.0
+                                     Mode Based Execution Control
+                               Services Configured:
+                                     Hypervisor enforced Code Integrity
+                               Services Running:
+                                     Hypervisor enforced Code Integrity
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Enforced
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+tanma
+tanma
